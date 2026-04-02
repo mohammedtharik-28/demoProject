@@ -1,0 +1,85 @@
+body{
+   margin: 0;
+   min-height: 100vh;
+   font-family: sans-serif;
+   background: linear-gradient(
+    to bottom,
+    #141414,
+    #5e1c9c,
+    #f15f0a
+  );
+}
+
+.navbar{
+  color: white;
+
+}
+
+.nav-menu{
+  font-size: 12px;
+}
+
+.navbar button{
+  background-color: #141414;
+  color: white;
+  border-radius: 5px;
+  border: 1px solid rgb(117, 117, 177);
+  font-size: 12px;
+  padding: 6px;
+}
+
+.feed-image{
+  height: 520px;
+  width: 400px;
+  border-radius: 20px;
+  display: block;
+}
+
+.feed-info{
+  color: white;
+}
+
+.feed-info h1{
+  color: rgb(154, 154, 201);
+  font-size: 60px;
+}
+
+.feed-info button{
+    background-color: #141414;
+  color: white;
+  border-radius: 5px;
+  border: 1px solid rgb(117, 117, 177);
+  font-size: 12px;
+  padding: 6px;
+}
+
+.feed-image-container{
+  position: relative;
+  width: 400px;
+}
+
+.overlay-text{
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  color: black;
+  font-size: 14px;
+  padding: 10px;
+  border-radius: 8px;
+  top: 75%;
+  left: 35%;
+  transform: translate(-50%, -50%);
+}
+
+.feed-scroll-info{
+  text-align: center;
+  padding: 10px;
+  color: rgb(216, 209, 226);
+  font-size: 80px;
+}
+
+.feed-scroll-image{
+  width: 80%;
+  border-radius: 10px;
+}
